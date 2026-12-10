@@ -9,7 +9,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/google/go-cmp/cmp"
 	configv1 "github.com/openshift/api/config/v1"
 	operatorv1 "github.com/openshift/api/operator/v1"
 	corev1 "k8s.io/api/core/v1"
@@ -17,6 +16,7 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/apis/meta/v1/unstructured"
 	"k8s.io/apimachinery/pkg/runtime"
+	"k8s.io/apimachinery/pkg/util/diff"
 	utilerrors "k8s.io/apimachinery/pkg/util/errors"
 	"k8s.io/client-go/util/retry"
 	"k8s.io/klog/v2"
@@ -232,7 +232,7 @@ func operatorStatusJSONPatchNoError(original, modified *operatorv1.OperatorStatu
 		return "modified object is nil"
 	}
 
-	return cmp.Diff(original, modified)
+	return diff.Diff(original, modified)
 }
 
 // UpdateConditionFn returns a func to update a condition.
@@ -307,7 +307,7 @@ func staticPodOperatorStatusJSONPatchNoError(original, modified *operatorv1.Stat
 	if modified == nil {
 		return "modified object is nil"
 	}
-	return cmp.Diff(original, modified)
+	return diff.Diff(original, modified)
 }
 
 // UpdateStaticPodConditionFn returns a func to update a condition.

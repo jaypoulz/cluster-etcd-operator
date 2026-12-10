@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/google/go-cmp/cmp"
 	batchv1 "k8s.io/api/batch/v1"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/api/equality"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
+	"k8s.io/apimachinery/pkg/util/diff"
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/klog/v2"
 
@@ -321,9 +321,9 @@ func inferImagePullPolicy(image string) corev1.PullPolicy {
 // logSpecDrift logs the differences between existing and desired CronJob specs.
 // NOTE: This function expects NORMALIZED specs (after normalizeCronJobSpec has been applied).
 func (c *CronJobController) logSpecDrift(existing, desired *batchv1.CronJob) {
-	diff := cmp.Diff(existing.Spec, desired.Spec)
-	if diff != "" {
-		klog.V(2).Infof("CronJob %s drift detected:\n%s", c.name, diff)
+	changes := diff.Diff(existing.Spec, desired.Spec)
+	if changes != "" {
+		klog.V(2).Infof("CronJob %s drift detected:\n%s", c.name, changes)
 	}
 }
 

@@ -4,9 +4,9 @@ import (
 	"bytes"
 	"encoding/base64"
 	"strings"
-	"text/template"
 	"time"
 
+	template "github.com/openshift/cluster-etcd-operator/pkg/templates/text"
 	"k8s.io/client-go/util/cert"
 )
 
@@ -71,7 +71,7 @@ func renderFile(name string, tb []byte, data interface{}) ([]byte, error) {
 		return nil, err
 	}
 	var buf bytes.Buffer
-	if err := tmpl.Execute(&buf, data); err != nil {
+	if err := tmpl.ExecuteWithResolver(&buf, data, nil); err != nil {
 		return nil, err
 	}
 	return buf.Bytes(), nil

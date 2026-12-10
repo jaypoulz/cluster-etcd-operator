@@ -4,12 +4,12 @@ import (
 	"math"
 	"reflect"
 	"strings"
-	"text/template"
 
 	operatorv1 "github.com/openshift/api/operator/v1"
 	"k8s.io/apimachinery/pkg/util/sets"
 
 	"github.com/openshift/cluster-etcd-operator/bindata"
+	template "github.com/openshift/cluster-etcd-operator/pkg/templates/text"
 )
 
 type NameValue struct {
@@ -138,7 +138,7 @@ func RenderTemplate(templateName string, subs *PodSubstitutionTemplate) (string,
 	}
 
 	w := &strings.Builder{}
-	err = tmpl.Execute(w, subs)
+	err = tmpl.ExecuteWithResolver(w, subs, nil)
 	if err != nil {
 		return "", err
 	}
