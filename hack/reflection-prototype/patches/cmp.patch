@@ -1,0 +1,11 @@
+--- a/vendor/github.com/google/go-cmp/cmp/internal/value/name.go
++++ b/vendor/github.com/google/go-cmp/cmp/internal/value/name.go
+@@ -141,7 +141,7 @@
+ 			if i > 0 {
+ 				b = append(b, "; "...)
+ 			}
+-			m := t.Method(i)
++			m := reflect.InterfaceMethod(t, i)
+ 			if qualified && m.PkgPath != "" {
+ 				b = append(b, '"')
+ 				b = append(b, m.PkgPath...)

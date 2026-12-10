@@ -1,0 +1,76 @@
+{
+  "base_commit": "2213ae56cc37f3670e0ddd84c84ab40aeb2c2e23",
+  "go_version": "go1.26.10",
+  "sources": [
+    {
+      "root": "goroot",
+      "path": "src/text/template/exec.go",
+      "sha256": "ca14feb551ec536deeddfd46efdfa60d1c328e6d1b00cd5aa6ca944e379c282a",
+      "patch": "patches/templates.patch"
+    },
+    {
+      "root": "goroot",
+      "path": "src/reflect/type.go",
+      "sha256": "d2c31904f1027eeca56fba323fcaca1e16d63f45e34c850e1f39c1790a4fb7a1",
+      "patch": "patches/reflect-interface.patch"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/github.com/google/go-cmp/cmp/internal/value/name.go",
+      "sha256": "b9603406c33ff8a1b33f12f268dea21549a40293df940a783f6f7db552601140",
+      "patch": "patches/cmp.patch"
+    }
+  ],
+  "template_sources": [
+    {
+      "root": "repo",
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "sha256": "3ddbadfbb62e344e7e6348798811a1571015ff3b0e7139e3cb1c229399b7900c"
+    },
+    {
+      "root": "repo",
+      "path": "bindata/bootkube/manifests/00_etcd-endpoints-cm.yaml",
+      "sha256": "129be6341512be84e892ddf7072cd62fde0cf18dbdad9dd64a251f8aab32a3d5"
+    },
+    {
+      "root": "repo",
+      "path": "bindata/bootkube/manifests/00_openshift-etcd-ns.yaml",
+      "sha256": "8cb1131ae74876ef655e5ddcf573538ca4d68fed16fffe05a467b1a122c34423"
+    },
+    {
+      "root": "repo",
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "sha256": "cc4189e4ab4d5360dee03a43a5b37b736ba53fa0ce9bb50cf27fc2ff88c614ed"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "sha256": "81f3f14f6b3094b875b8c4a51d2ddda8344c47326866013ec4e29869313cc68f"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "sha256": "f79613721ad04c9b438dfb30fe0ac3deca85c487658b0aa04a1ae6e4395bfd90"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "sha256": "b0ab4685a199b6246ff459b7c7ac0e1d47dfa6983d72efc11b2948c9f99cd674"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "sha256": "9c92047038baeb79b1486aa5636b581f8c18746670f38bffb4061c1616a19a11"
+    },
+    {
+      "root": "repo",
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "sha256": "be54020d8d18797b9a9d727b68483495106bbe211b528db42dae6636b71d1fc7"
+    },
+    {
+      "root": "goroot",
+      "path": "src/html/template/escape.go",
+      "sha256": "003ea3bf183b8adf0a942cec4983549a8d14d3f322b95e607b06e8b89e4579aa"
+    }
+  ]
+}

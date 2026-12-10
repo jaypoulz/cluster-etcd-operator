@@ -1,0 +1,8 @@
+package reflect_test
+import("io";"reflect";"testing")
+type privateSignature interface { hidden(int) (string,error); Public(...io.Reader) io.Writer }
+func TestInterfaceMethodMetadataCompatibility(t *testing.T){
+ types:=[]reflect.Type{reflect.TypeFor[any](),reflect.TypeFor[error](),reflect.TypeFor[io.ReadWriteCloser](),reflect.TypeFor[privateSignature](),reflect.TypeFor[interface{ Named() privateSignature }]()}
+ for _,typ:=range types{for i:=-1;i<=typ.NumMethod();i++{want:=typ.Method(i);got:=reflect.InterfaceMethod(typ,i);if !reflect.DeepEqual(want,got){t.Fatalf("%v method %d: %#v != %#v",typ,i,got,want)}}}
+ defer func(){if recover()==nil{t.Error("non-interface input must panic")}}();reflect.InterfaceMethod(reflect.TypeFor[int](),0)
+}

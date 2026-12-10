@@ -1,0 +1,28 @@
+--- a/src/reflect/type.go
++++ b/src/reflect/type.go
+@@ -1041,7 +1041,11 @@
+ }
+ 
+ // Method returns the i'th method in the type's method set.
+-func (t *interfaceType) Method(i int) (m Method) {
++func (t *interfaceType) Method(i int) Method {
++	return t.interfaceMethod(i)
++}
++
++func (t *interfaceType) interfaceMethod(i int) (m Method) {
+ 	if i < 0 || i >= len(t.Methods) {
+ 		return
+ 	}
+@@ -2937,3 +2941,12 @@
+ 		}
+ 	}
+ }
++
++// InterfaceMethod returns the i-th method signature of an interface type.
++// It does not retrieve a concrete method implementation. Non-interface types
++// panic. Method ordering, unexported metadata and invalid-index behavior match
++// Type.Method for interface types.
++func InterfaceMethod(t Type, i int) Method {
++ if t.Kind() != Interface { panic("reflect: InterfaceMethod of non-interface type") }
++ return (*interfaceType)(unsafe.Pointer(t.common())).interfaceMethod(i)
++}

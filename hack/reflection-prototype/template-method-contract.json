@@ -1,0 +1,879 @@
+{
+  "Aliases": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "AllChildCommandsHaveGroup": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "CommandPath": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "CommandPathPadding": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "Commands": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "Example": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "FlagUsages": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "GroupID": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "Groups": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasAvailableInheritedFlags": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasAvailableLocalFlags": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasAvailableSubCommands": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasExample": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasHelpSubCommands": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "ID": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "InheritedFlags": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "IsAdditionalHelpTopicCommand": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "IsAvailableCommand": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "LocalFlags": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "Name": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    },
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "NameAndAliases": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "NamePadding": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "Runnable": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2042,
+      "root": "repo"
+    }
+  ],
+  "Short": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2042,
+      "root": "repo"
+    }
+  ],
+  "Title": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "UseLine": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 1942,
+      "root": "repo"
+    }
+  ],
+  "HasSubCommands": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2042,
+      "root": "repo"
+    }
+  ],
+  "Long": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2042,
+      "root": "repo"
+    }
+  ],
+  "UsageString": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2042,
+      "root": "repo"
+    }
+  ],
+  "DisplayName": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2064,
+      "root": "repo"
+    }
+  ],
+  "Version": [
+    {
+      "path": "vendor/github.com/spf13/cobra/command.go",
+      "line": 2064,
+      "root": "repo"
+    }
+  ],
+  "Bucket": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Buckets": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Counts": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "Elapsed": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "ElapsedTime": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "EventLogs": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "Events": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Expanded": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Families": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Family": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "IsErr": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "MaxErrAge": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "Stack": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "String": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    }
+  ],
+  "What": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "When": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "WhenString": [
+    {
+      "path": "vendor/golang.org/x/net/trace/events.go",
+      "line": 432,
+      "root": "repo"
+    },
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Count": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "CumulativePct": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "GraphWidth": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Lower": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Mean": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Median": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "N": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Pct": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "StandardDeviation": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Upper": [
+    {
+      "path": "vendor/golang.org/x/net/trace/histogram.go",
+      "line": 337,
+      "root": "repo"
+    }
+  ],
+  "Active": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "ActiveTraceCount": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "CompletedTraces": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Cond": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Empty": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Histogram": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "HistogramWindow": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Sensitive": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "ShowSensitive": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Total": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Traced": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "Traces": [
+    {
+      "path": "vendor/golang.org/x/net/trace/trace.go",
+      "line": 969,
+      "root": "repo"
+    }
+  ],
+  "BootstrapScalingStrategy": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    },
+    {
+      "path": "bindata/bootkube/manifests/00_etcd-endpoints-cm.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ComputedEnvVars": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "EscapedBootstrapIP": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "EtcdAddress": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Hostname": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Image": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    },
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ListenClient": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ListenClientHTTP": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ListenMetricServer": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ListenPeer": [
+    {
+      "path": "bindata/bootkube/bootstrap-manifests/etcd-member-pod.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "BootstrapIP": [
+    {
+      "path": "bindata/bootkube/manifests/00_etcd-endpoints-cm.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "EtcdEndpointConfigmapData": [
+    {
+      "path": "bindata/bootkube/manifests/00_etcd-endpoints-cm.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "NamespaceAnnotations": [
+    {
+      "path": "bindata/bootkube/manifests/00_openshift-etcd-ns.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "CipherSuites": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "EnableEtcdContainer": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "EnvVars": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "FailureThreshold": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "InitialDelaySeconds": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ListenAddress": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "LivenessProbe": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "LocalhostAddress": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "LogLevel": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "OperatorImage": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "PeriodSeconds": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "ReadinessProbe": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "SnapshotCount": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "StartupProbe": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "SuccessThreshold": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "TimeoutSeconds": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Value": [
+    {
+      "path": "bindata/etcd/pod.gotpl.yaml",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Children": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Description": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "FormatRules": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Functions": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "GeneralUsage": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Macros": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Persona": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Signature": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Type": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "UserPrompt": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ],
+  "Variables": [
+    {
+      "path": "vendor/github.com/google/cel-go/cel/templates/authoring.tmpl",
+      "line": 1,
+      "root": "repo"
+    }
+  ]
+}
